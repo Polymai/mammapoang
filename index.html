@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mammapoäng</title>
+    <meta name="description" content="Mammapoäng hjälper familjer att ge pluspoäng, följa barnens framsteg och dela poängtavlan med kod.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/shell.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="data/supabaseConfig.js"></script>
+  </head>
+  <body>
+    <header class="app-header" aria-label="Huvudnavigation">
+      <a class="brand" href="#/" aria-label="Mammapoäng startsida">Mammapoäng</a>
+      <nav class="desktop-nav" aria-label="Primär">
+        <a data-nav-link href="#/">Start</a>
+        <a data-nav-link data-auth-required href="#/dashboard">Familj</a>
+        <a data-nav-link href="#/scoreboard">Poängtavla</a>
+      </nav>
+      <div class="header-actions">
+        <button class="ghost-button" id="header-auth-button" type="button">Logga in</button>
+        <button class="icon-button menu-button" id="menu-toggle" type="button" aria-label="Öppna meny" aria-controls="mobile-panel" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+      <div class="mobile-menu" id="mobile-panel" hidden>
+        <a data-mobile-nav href="#/">Start</a>
+        <a data-mobile-nav data-auth-required href="#/dashboard">Familj</a>
+        <a data-mobile-nav href="#/scoreboard">Poängtavla</a>
+        <button class="ghost-button" id="mobile-auth-button" type="button">Logga in</button>
+      </div>
+    </header>
+    <main id="app-root" class="app-main" tabindex="-1">
+      <section class="loading-screen" aria-live="polite">
+        <div class="loader"></div>
+        <p>Laddar Mammapoäng...</p>
+      </section>
+    </main>
+    <div id="toast-root" class="toast-root" aria-live="polite"></div>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

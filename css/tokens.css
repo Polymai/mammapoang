@@ -1,0 +1,9 @@
+:root {
+  --color-cream: #fff8ec;
+  --color-ink: #2b2230;
+  --color-coral: #ef6f7e;
+  --font-family: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  --radius: 8px;
+  --shadow-soft: 0 18px 55px color-mix(in srgb, var(--color-ink) 16%, transparent);
+  --header-height: 74px;
+}
